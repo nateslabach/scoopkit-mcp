@@ -7,6 +7,8 @@
 [![Free tier](https://img.shields.io/badge/free_tier-no_key_needed-2ef2a0)](https://api.scoopkit.dev/v1/demo/events)
 [![Glama](https://glama.ai/mcp/connectors/dev.scoopkit/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.scoopkit/mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nateslabach-scoopkit-mcp-a08172d5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nateslabach-scoopkit-mcp-a08172d5)
+
 AI-industry news for agents. When a model ships, forty outlets write about it; Scoopkit returns
 the story once, as a structured event classified against a published taxonomy (10 categories,
 57 subcategories), with its sources and a `correction_history` showing how the story changed.
